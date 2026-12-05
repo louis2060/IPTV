@@ -30,6 +30,7 @@
 無線新聞,https://cdn.qd.je/163189/wxxw
 TVB PLUS,http://167.88.62.43:64012/0.ts
 TVB PLUS,https://10.fast.hidns.vip/163189/tvbp/
+TVB PLUS,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/tvbp.flv
 TVB PLUS,https://cdn3.indevs.in/stream/tvb/tvbp/
 TVB PLUS,http://50.7.233.114:8278/j2_twn/playlist.m3u8
 TVB PLUS,http://cdn3.123.rr.kg/stream/tvb/tvbp/
@@ -38,6 +39,7 @@ ViuTV,https://10.fast.hidns.vip/163189/viu/
 ViuTV,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu.flv 
 ViuTV,http://50.7.233.114:8278/viu1_twn/playlist.m3u8
 HOY77,http://120.234.44.98:18180/TV00000000000000000036@HHZT
+HOY77,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hoy77.flv
 HOY77,https://cc.123.rr.kg/163189/hoy
 HOY77,https://fast.hidns.vip/163189/hoy
 HOY77,http://cdn6.123.rr.kg/163189/hoy
@@ -45,6 +47,7 @@ HOY77,http://cdn.123.rr.kg/163189/hoy
 HOY77,https://cdn6.cc.cd/163189/hoy
 HOY77,http://iptv.4666888.xyz/iptv2A.php?id=35
 HOY78,https://fast.hidns.vip/163189/hoy78
+HOY78,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hoy78.flv
 HOY78,http://120.234.44.98:18180/TV00000000000000000088@HHZT
 HOY78,http://cdn.123.rr.kg/163189/hoy78
 RTHK31,https://fast.hidns.vip/163189/rthk31
@@ -58,10 +61,8 @@ RTHK32,http://cdn.123.rr.kg/163189/rthk32
 TVB星河,https://cc.123.rr.kg/163189/tvbxh
 TVB星河,https://cdn3.indevs.in/stream/live/tvbxh/
 TVB星河,https://10.fast.hidns.vip/163189/xinghe/
-TVB星河,https://cdn6.cc.cd/163189/tvbxh
 功夫台,https://cc.123.rr.kg/163189/yzwx
 功夫台,http://cdn6.123.rr.kg/163189/yzwx
-功夫台,https://cdn6.cc.cd/163189/yzwx
 麵包台,https://video.bread-tv.com:8091/hls-live24/online/index.m3u8
 千禧經典台,https://hrtv.118138.xyz/hr/VFZC57uP5YW45Y-w.m3u8
 千禧經典台,https://cdn3.indevs.in/stream/live/tvbc/
@@ -78,13 +79,13 @@ TVB星河,https://cdn6.cc.cd/163189/tvbxh
 娛樂新聞台,http://cc.123.rr.kg/163189/ylxw
 娛樂新聞台,http://iptv.4666888.xyz/iptv2A.php?id=36
 新時代電視1台,http://167.88.62.43:64026/0.ts
+TVB1,https://cc.123.rr.kg/163189/tvb1
 TVB1,https://hrtv.118138.xyz/hr/VFZCMQ.m3u8
 TVB1,http://iptv.4666888.xyz/iptv2A.php?id=25
 TVB1,http://cdn6.123.rr.kg/163189/tvb1
 TVB1,https://cdn6.cc.cd/163189/tvb1
-TVBJ1,http://cdn6.123.rr.kg/163189/j1
+TVBJ1,https://cc.123.rr.kg/163189/j1
 TVBJ1,http://iptv.4666888.xyz/iptv2A.php?id=26
-TVBJ1,https://cdn6.cc.cd/163189/j1
 SUPER金曲,http://iptv.4666888.xyz/iptv2A.php?id=17
 SUPER獎門人,https://hrtv.118138.xyz/hr/VFZCIOWllumXqOS6ug.m3u8
 SUPER獎門人,http://iptv.4666888.xyz/iptv2A.php?id=31
@@ -93,8 +94,8 @@ NOW新聞台,https://cdn3.indevs.in/stream/163189/332/
 NOW新聞台,https://fast.hidns.vip/163189/now
 NOW新聞台,http://psyl11.dyndns.tv:35451/live/axdynowtream/fSlawNmh15/23.ts
 NOW新聞台,https://cdn.qd.je/163189/now
-NOW爆谷台,rtmp://pull-mpeg-hs-cny-f5.douyincdn.com/live/xiangjiaoge-baogu
-NOW星影台,rtmp://pull-mpeg-hs-cny-f5.douyincdn.com/live/xiangjiaoge-xingying
+NOW爆谷台,https://hrtv.118138.xyz/hr/Tk9X54iG6LC357Kk.m3u8
+NOW星影台,https://hrtv.118138.xyz/hr/Tk9X5pif5b2x57Kk.m3u8
 美亞電影,http://50.7.233.114:8278/meiyamovie_twn/playlist.m3u8
 美亞電影,http://xsmt.ccwu.cc/xsmt/smt.php?id=2099
 天映頻道,https://cdn3.indevs.in/stream/live/typd/
