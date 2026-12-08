@@ -221,6 +221,7 @@ Astro 欢喜台,http://cdn3.123.rr.kg/stream/live/hxt/
 广东体育,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdty
 广东体育,http://167.88.62.43:64013/0.ts
 广东民生,http://38.75.136.137:98/gslb/dsdqpub/gdgg.m3u8?auth=testpub
+广东民生,http://107.150.60.122/live/gdgg.m3u8
 广东民生,http://120.198.84.146:9901/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
 广东民生,http://120.238.94.82:9901/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0
 广东民生,http://ikuai.huase.ltd:8888/udp/239.77.0.225:5146
@@ -293,6 +294,7 @@ Astro 欢喜台,http://cdn3.123.rr.kg/stream/live/hxt/
 广东卫视,http://183.57.248.89:8183/tsfile/live/0125_1.m3u8
 广东卫视,http://120.76.248.139/live/bfgd/4200000092.m3u8
 CCTV1综合,http://173.208.234.146/live/cctv1.m3u8
+CCTV1综合,http://sagrad.org:8181/3m1080p/cctv1.m3u8
 CCTV1综合,http://5700.de5.net/cctv/ysp.php?action=play&id=cctv1
 CCTV1综合,http://74.91.26.218:82/live/cctv1hd.m3u8
 CCTV1综合,http://go.bkpcp.top/mg/cctv1
@@ -304,6 +306,7 @@ CCTV2财经,http://go.bkpcp.top/mg/cctv2
 CCTV2财经,http://38.75.136.137:98/gslb/dsdqpub/cctv2hd.m3u8?auth=testpub
 CCTV2财经,http://173.208.234.146/live/cctv2.m3u8
 CCTV3综艺,http://173.208.234.146/live/cctv3.m3u8
+CCTV3综艺,http://sagrad.org:8181/3m1080p/cctv3.m3u8
 CCTV3综艺,http://5700.de5.net/cctv/ysp.php?action=play&id=cctv3
 CCTV3综艺,http://74.91.26.218:82/live/cctv3hd.m3u8
 CCTV3综艺,http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv3
@@ -313,6 +316,7 @@ CCTV3综艺,http://107.150.60.122/live/cctv3hd.m3u8
 CCTV3综艺,http://iptv.852851.xyz/l/01Z_WzWGXNpN-j28fwGlekE9jl_3NPXoliRNwbskqbr-TFOaI72j4RwoZupEFRdt/play
 CCTV3综艺,http://173.208.212.130:8181/1080p/cctv3.m3u8
 CCTV4中文国际,http://173.208.234.146/live/cctv4.m3u8
+CCTV4中文国际,http://sagrad.org:8181/3m1080p/cctv4.m3u8
 CCTV4中文国际,http://5700.de5.net/cctv/ysp.php?action=play&id=cctv4
 CCTV4中文国际,http://74.91.26.218:82/live/cctv4hd.m3u8
 CCTV4中文国际,http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv4
@@ -321,6 +325,7 @@ CCTV4中文国际,http://38.75.136.137:98/gslb/dsdqpub/cctv4hd.m3u8?auth=testpub
 CCTV4中文国际,http://107.150.60.122/live/cctv4hd.m3u8
 CCTV4中文国际,http://173.208.212.130:8181/1080p/cctv4.m3u8 
 CCTV5体育,http://173.208.234.146/live/cctv5.m3u8
+CCTV5体育,http://sagrad.org:8181/3m1080p/cctv5.m3u8
 CCTV5体育,http://173.208.212.130:8181/1080p/cctv5.m3u8 
 CCTV5体育,http://5700.de5.net/cctv/ysp.php?action=play&id=cctv5
 CCTV5体育,http://74.91.26.218:82/live/cctv5hd.m3u8
@@ -337,6 +342,7 @@ CCTV5+体育赛事,http://go.bkpcp.top/mg/cctv5p
 CCTV5+体育赛事,http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub
 CCTV5+体育赛事,http://107.150.60.122/live/cctv5p.m3u8
 CCTV6电影,http://173.208.234.146/live/cctv6.m3u8
+CCTV6电影,http://sagrad.org:8181/3m1080p/cctv6.m3u8
 CCTV6电影,http://5700.de5.net/cctv/ysp.php?action=play&id=cctv6
 CCTV6电影,http://74.91.26.218:82/live/cctv6hd.m3u8
 CCTV6电影,http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv6
@@ -365,6 +371,7 @@ CCTV13新闻,http://go.bkpcp.top/mg/cctv13
 CCTV14少儿,http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv14
 CCTV14少儿,http://go.bkpcp.top/mg/cctv14
 CCTV15音乐,http://173.208.234.146/live/cctv15.m3u8
+CCTV15音乐,http://sagrad.org:8181/3m1080p/cctv15.m3u8
 CCTV15音乐,http://5700.de5.net/cctv/ysp.php?action=play&id=cctv15
 CCTV15音乐,http://74.91.26.218:82/live/cctv15hd.m3u8
 CCTV15音乐,http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv15
@@ -374,6 +381,7 @@ CCTV15音乐,http://107.150.60.122/live/cctv15hd.m3u8
 CCTV15音乐,http://iptv.852851.xyz/l/3xG-Qxj3_NYJ9s3SmTj1KaaJAsIRbEZe5zPxjQLnNbSyxH-WpGiC704aGqeY4R4a/play
 CCTV15音乐,http://173.208.212.130:8181/1080p/cctv15.m3u8 
 CCTV17农业农村,http://173.208.234.146/live/cctv17.m3u8
+CCTV17农业农村,http://sagrad.org:8181/3m1080p/cctv17.m3u8
 CCTV17农业农村,http://5700.de5.net/cctv/ysp.php?action=play&id=cctv17
 CCTV17农业农村,http://74.91.26.218:82/live/cctv17hd.m3u8
 CCTV17农业农村,http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv17
