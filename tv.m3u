@@ -26,6 +26,7 @@ TVB PLUS,http://167.88.62.43:64012/0.ts
 TVB PLUS,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/tvbp.flv
 TVB PLUS,https://cdn3.indevs.in/stream/tvb/tvbp/
 ViuTV,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=11&s=2
+ViuTV,https://hrtv.118138.xyz/hr/VklVVFY.m3u8
 ViuTV,http://120.234.44.98:18180/TV00000000000000000037@HHZT
 ViuTV,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu.flv
 HOY77,http://120.234.44.98:18180/TV00000000000000000036@HHZT
@@ -55,8 +56,7 @@ TVB1,https://cc.123.rr.kg/163189/tvb1
 TVB1,https://hrtv.118138.xyz/hr/VFZCMQ.m3u8
 TVB1,http://iptv.4666888.xyz/iptv2A.php?id=25
 TVB1,https://cdn6.cc.cd/163189/tvb1
-TVBJ1,http://iptv.4666888.xyz/iptv2A.php?id=26
-TVBJ1,https://cc.123.rr.kg/163189/j1
+TVBJ1,https://hrtv.118138.xyz/hr/VFZCSjE.m3u8
 SUPER金曲,https://hrtv.118138.xyz/hr/VFZC6YeR5puy.m3u8
 SUPER金曲,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=22&s=5
 SUPER獎門人,https://hrtv.118138.xyz/hr/VFZCIOWllumXqOS6ug.m3u8
@@ -69,6 +69,7 @@ NOW爆谷台,https://hrtv.118138.xyz/hr/Tk9X54iG6LC357Kk.m3u8
 NOW爆谷台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=18&s=2
 NOW星影台,https://hrtv.118138.xyz/hr/Tk9X5pif5b2x57Kk.m3u8
 NOW星影台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=19&s=2
+美亞電影,https://hrtv.118138.xyz/hr/576O5Lqe6Zu75b2x5Y-w.m3u8
 美亞電影,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=13&s=1
 天映頻道,https://cdn3.indevs.in/stream/live/typd/
 鳳凰資訊,http://bobohome.ignorelist.com:20247/fengshows?id=1.m3u8
@@ -106,9 +107,11 @@ NOW星影台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=12345
 澳門Macau,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=46&s=2
 澳門Macau,https://cc.123.rr.kg/163189/as
 台灣,#genre#
+TVBS新聞台,https://hrtv.118138.xyz/hr/VFZCU-aWsOmXuw.m3u8
 TVBS新聞台,https://d2jc41c1shgcol.cloudfront.net/live/tvbsnewsqt/playlist.m3u8
 東森新聞,http://8.134.101.151/ebcnews
 東森新聞,https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8
+中天新聞,https://hrtv.118138.xyz/hr/5Lit5aSp5paw6Ze7.m3u8
 中天新聞,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv
 中天新聞,http://8.134.101.151/ztxw-2
 中天新聞,http://dev.sugonedu.com:8081/live/999ztxw.m3u8
@@ -117,8 +120,8 @@ TVBS新聞台,https://d2jc41c1shgcol.cloudfront.net/live/tvbsnewsqt/playlist.m3u
 寰宇新聞,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hyxw.flv
 寰宇新聞,https://hrtv.118138.xyz/hr/5a-w5a6H5paw6Ze7.m3u8
 非凡新聞,http://167.88.62.43:64018/0.ts
+非凡新聞,https://hrtv.118138.xyz/hr/6Z2e5Yeh5paw6Ze7.m3u8
 非凡新聞,rtmp://f13h.mine.nu/sat/tv581
-非凡新聞,http://iptv.4666888.xyz/iptv2A.php?id=44
 美食星球,http://167.88.62.43:64017/0.ts
 美食星球,https://hrtv.118138.xyz/hr/576O6aOf5pif55CD.m3u8
 民視,http://iptv.4666888.xyz/iptv2A.php?id=55
