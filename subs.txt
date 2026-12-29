@@ -1,8 +1,8 @@
-#v1 1798515509291
+#v1 1798515659317
 +1798028993829|HRTV|https://hrtv.118138.xyz/tv_proxy.m3u
 -1798087107053|斯玛特|https://freetv.us.ci/live.m3u
 -1798087346546|yingshi|https://freetv.us.ci/yingshi.m3u
 -1798371263923|继续折腾|http://zo.gt.tc/o/i/继续折腾.txt
 -1798109717757|Guovin全国直播|http://117.82.227.84:8085/
 +1798340125565|咪咕源|http://39.103.61.252:1230/migu.php?m3u&token=xiang
-+1798515499472|刘学猛|https://liuxuemeng100.dpdns.org/live.txt
+-1798515652187|刘学猛|https://liuxuemeng100.dpdns.org/live.txt
