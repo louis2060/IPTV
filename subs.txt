@@ -1,4 +1,4 @@
-#v1 1798544736823
+#v1 1798544908798
 +1798028993829|HRTV|https://hrtv.118138.xyz/tv_proxy.m3u
 -1798087107053|斯玛特|https://freetv.us.ci/live.m3u
 -1798087346546|yingshi|https://freetv.us.ci/yingshi.m3u
@@ -7,4 +7,4 @@
 +1798340125565|咪咕源|http://39.103.61.252:1230/migu.php?m3u&token=xiang
 -1798515652187|刘学猛|https://liuxuemeng100.dpdns.org/live.txt
 -1798517200458|iptv.yang|https://iptv.yang-1989.xyz/playlist.m3u
-+1798544729903|zxmlxw520|https://raw.githubusercontent.com/zxmlxw520/5566/refs/heads/main/dstv.txt
+-1798544906098|zxmlxw520|https://raw.githubusercontent.com/zxmlxw520/5566/refs/heads/main/dstv.txt
